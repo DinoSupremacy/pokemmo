@@ -2,7 +2,7 @@
   {
     "id": "estrategia-uno",
     "titulo": "Estrategia número uno",
-    "nivel": "basico",
+    "nivel": "RED",
     "resumen": "La más sencilla: ideal para empezar sin preparación.",
     "tiempo": "10 min",
     "dificultad": "Baja",
@@ -14,7 +14,7 @@
   {
     "id": "estrategia-dos",
     "titulo": "Estrategia número dos",
-    "nivel": "basico",
+    "nivel": "RED",
     "resumen": "Otra idea simple que cualquiera puede probar hoy mismo.",
     "tiempo": "20 min",
     "dificultad": "Baja",
