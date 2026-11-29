@@ -162,7 +162,7 @@ a { color: var(--azul); }
 }
 .tag-RED { color: var(--RED); }
 .tag-medio { color: var(--medio); }
-.tag-avanzado { color: var(--avanzado); }
+.tag-Elite4 { color: var(--Elite4); }
 
 /* ===== Tabla ===== */
 .table-wrap { overflow-x: auto; margin-top: 1rem; }
