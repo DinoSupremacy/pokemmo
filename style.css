@@ -1,19 +1,20 @@
 /* ==========================================================
-   COLORES Y MEDIDAS
+   COLORES Y MEDIDAS (TEMA OSCURO)
    Para cambiar el look de toda la página, edita estos valores.
    ========================================================== */
 :root {
-  --fondo: #eef3f8;        /* fondo general */
-  --panel: #ffffff;        /* fondo de tarjetas */
-  --tinta: #14213d;        /* color del texto y barra superior */
-  --suave: #5a6785;        /* texto secundario */
-  --azul: #2f5bea;         /* color principal */
-  --amarillo: #ffc93c;     /* color de acento */
-  --borde: #d5dded;
+  --fondo: #12162b;        /* fondo general */
+  --barra: #0c1020;        /* barra superior y pie de página */
+  --panel: #1b2140;        /* fondo de tarjetas */
+  --borde: #2c3566;        /* líneas y bordes */
+  --texto: #e8ecf8;        /* texto principal */
+  --suave: #9aa6c8;        /* texto secundario */
+  --azul: #6f8cff;         /* color principal */
+  --amarillo: #ffd166;     /* color de acento */
 
-  --basico: #1f8a4c;
-  --medio: #b8770b;
-  --avanzado: #b3261e;
+  --basico: #5fd38d;
+  --medio: #f0b44c;
+  --avanzado: #ff7b72;
 
   --radio: 10px;
   --ancho: 1040px;
@@ -22,12 +23,12 @@
 /* ===== Reglas generales ===== */
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; color-scheme: dark; }
 
 body {
   margin: 0;
   background: var(--fondo);
-  color: var(--tinta);
+  color: var(--texto);
   font-family: "Nunito Sans", system-ui, sans-serif;
   font-size: 1.05rem;
   line-height: 1.6;
@@ -54,7 +55,8 @@ a { color: var(--azul); }
   justify-content: space-between;
   gap: 1rem;
   padding: 0.8rem 1.25rem;
-  background: var(--tinta);
+  background: var(--barra);
+  border-bottom: 1px solid var(--borde);
 }
 
 .brand {
@@ -66,7 +68,7 @@ a { color: var(--azul); }
 }
 
 .topbar nav { display: flex; gap: 1.1rem; }
-.topbar nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.topbar nav a { color: var(--texto); text-decoration: none; font-weight: 600; }
 .topbar nav a:hover { color: var(--amarillo); }
 
 /* ===== Portada ===== */
@@ -88,16 +90,16 @@ a { color: var(--azul); }
   margin-top: 0.5rem;
   padding: 0.75rem 1.4rem;
   background: var(--azul);
-  color: #fff;
+  color: #0c1020;
   font-weight: 700;
   text-decoration: none;
   border-radius: var(--radio);
 }
-.button:hover { background: #2349c4; }
+.button:hover { background: #93a9ff; }
 
 .startbox {
   background: var(--panel);
-  border: 2px solid var(--tinta);
+  border: 2px solid var(--azul);
   border-radius: var(--radio);
   padding: 1.5rem;
   box-shadow: 6px 6px 0 var(--amarillo);
@@ -122,13 +124,13 @@ a { color: var(--azul); }
   font-weight: 600;
   padding: 0.4rem 1rem;
   background: var(--panel);
-  color: var(--tinta);
+  color: var(--texto);
   border: 2px solid var(--borde);
   border-radius: 999px;
   cursor: pointer;
 }
 .chip:hover { border-color: var(--azul); }
-.chip.active { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+.chip.active { background: var(--azul); border-color: var(--azul); color: #0c1020; }
 
 /* ===== Tarjetas ===== */
 .cards {
@@ -172,8 +174,8 @@ table {
   border: 1px solid var(--borde);
 }
 th, td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--borde); }
-th { background: var(--tinta); color: #fff; font-weight: 600; }
-tbody tr:hover { background: #f3f7ff; }
+th { background: var(--barra); color: var(--amarillo); font-weight: 600; }
+tbody tr:hover { background: #232a52; }
 
 /* ===== Preguntas frecuentes ===== */
 details {
@@ -190,8 +192,9 @@ details p { margin: 0.7rem 0 0; color: var(--suave); }
 .footer {
   text-align: center;
   padding: 2rem 1rem;
-  background: var(--tinta);
-  color: #cfd6e6;
+  background: var(--barra);
+  border-top: 1px solid var(--borde);
+  color: var(--suave);
 }
 .footer p { margin: 0; }
 
