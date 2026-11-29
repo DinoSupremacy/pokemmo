@@ -1,0 +1,207 @@
+/* ==========================================================
+   COLORES Y MEDIDAS
+   Para cambiar el look de toda la página, edita estos valores.
+   ========================================================== */
+:root {
+  --fondo: #eef3f8;        /* fondo general */
+  --panel: #ffffff;        /* fondo de tarjetas */
+  --tinta: #14213d;        /* color del texto y barra superior */
+  --suave: #5a6785;        /* texto secundario */
+  --azul: #2f5bea;         /* color principal */
+  --amarillo: #ffc93c;     /* color de acento */
+  --borde: #d5dded;
+
+  --basico: #1f8a4c;
+  --medio: #b8770b;
+  --avanzado: #b3261e;
+
+  --radio: 10px;
+  --ancho: 1040px;
+}
+
+/* ===== Reglas generales ===== */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Nunito Sans", system-ui, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+}
+
+a { color: var(--azul); }
+
+/* Se ve un borde cuando navegas con el teclado (accesibilidad) */
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
+
+/* ===== Barra superior ===== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1.25rem;
+  background: var(--tinta);
+}
+
+.brand {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--amarillo);
+  text-decoration: none;
+}
+
+.topbar nav { display: flex; gap: 1.1rem; }
+.topbar nav a { color: #fff; text-decoration: none; font-weight: 600; }
+.topbar nav a:hover { color: var(--amarillo); }
+
+/* ===== Portada ===== */
+.hero {
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 4rem 1.25rem 3rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; }
+.hero p { color: var(--suave); max-width: 52ch; }
+
+.button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  background: var(--azul);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--radio);
+}
+.button:hover { background: #2349c4; }
+
+.startbox {
+  background: var(--panel);
+  border: 2px solid var(--tinta);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  box-shadow: 6px 6px 0 var(--amarillo);
+}
+.startbox h2 { font-size: 1.3rem; }
+.startbox ul { margin: 0; padding-left: 1.2rem; }
+
+/* ===== Secciones ===== */
+.section {
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+.section h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); }
+.lead { color: var(--suave); margin-top: 0; }
+
+/* ===== Botones de filtro ===== */
+.filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 1.5rem; }
+
+.chip {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.4rem 1rem;
+  background: var(--panel);
+  color: var(--tinta);
+  border: 2px solid var(--borde);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.chip:hover { border-color: var(--azul); }
+.chip.active { background: var(--tinta); border-color: var(--tinta); color: #fff; }
+
+/* ===== Tarjetas ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.4rem;
+}
+.card h3 { font-size: 1.25rem; margin-top: 0.7rem; }
+.card p { margin: 0 0 0.8rem; color: var(--suave); }
+.card ul { margin: 0; padding-left: 1.2rem; }
+
+/* Esta clase la usa el script para esconder tarjetas */
+.card.oculta { display: none; }
+
+.tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  border: 2px solid currentColor;
+}
+.tag-basico { color: var(--basico); }
+.tag-medio { color: var(--medio); }
+.tag-avanzado { color: var(--avanzado); }
+
+/* ===== Tabla ===== */
+.table-wrap { overflow-x: auto; margin-top: 1rem; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border: 1px solid var(--borde);
+}
+th, td { padding: 0.8rem 1rem; text-align: left; border-bottom: 1px solid var(--borde); }
+th { background: var(--tinta); color: #fff; font-weight: 600; }
+tbody tr:hover { background: #f3f7ff; }
+
+/* ===== Preguntas frecuentes ===== */
+details {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 0.9rem 1.2rem;
+  margin-bottom: 0.7rem;
+}
+summary { cursor: pointer; font-weight: 700; }
+details p { margin: 0.7rem 0 0; color: var(--suave); }
+
+/* ===== Pie de página ===== */
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--tinta);
+  color: #cfd6e6;
+}
+.footer p { margin: 0; }
+
+/* ===== Celulares y pantallas pequeñas ===== */
+@media (max-width: 720px) {
+  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
+  .topbar nav { gap: 0.7rem; font-size: 0.95rem; }
+}
+
+/* Respeta a quien prefiere pocas animaciones */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

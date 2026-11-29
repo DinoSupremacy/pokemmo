@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CAMBIA: el título que aparece en la pestaña del navegador -->
+  <title>Mi Guía de Estrategias</title>
+  <meta name="description" content="Guía personal de estrategias, paso a paso.">
+
+  <!-- Tipografías de Google Fonts (gratis) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Aquí se conecta el archivo de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== BARRA SUPERIOR ========== -->
+  <header class="topbar">
+    <a class="brand" href="#inicio">Mi Guía</a>
+    <nav aria-label="Secciones">
+      <a href="#estrategias">Estrategias</a>
+      <a href="#comparar">Comparar</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== PORTADA ========== -->
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h1>Guía de estrategias para ganar tiempo y recursos</h1>
+        <p>
+          <!-- CAMBIA: explica en 1 o 2 frases de qué trata tu página -->
+          Aquí reúno lo que he aprendido, ordenado de lo más fácil a lo más avanzado,
+          para que puedas empezar hoy mismo.
+        </p>
+        <a class="button" href="#estrategias">Ver estrategias</a>
+      </div>
+
+      <aside class="startbox">
+        <h2>Empieza aquí</h2>
+        <ul>
+          <!-- CAMBIA: 3 o 4 pasos básicos de tu tema -->
+          <li>Lee la estrategia básica primero.</li>
+          <li>Prueba una sola cosa a la vez.</li>
+          <li>Anota qué te funcionó.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- ========== ESTRATEGIAS (tarjetas con filtro) ========== -->
+    <section class="section" id="estrategias">
+      <h2>Estrategias</h2>
+      <p class="lead">Elige un nivel para filtrar la lista.</p>
+
+      <!-- Botones de filtro: cada uno tiene data-filter con el nombre del nivel -->
+      <div class="filters" role="group" aria-label="Filtrar por nivel">
+        <button class="chip active" data-filter="todas">Todas</button>
+        <button class="chip" data-filter="basico">Básico</button>
+        <button class="chip" data-filter="medio">Medio</button>
+        <button class="chip" data-filter="avanzado">Avanzado</button>
+      </div>
+
+      <div class="cards">
+
+        <!-- Para añadir una tarjeta nueva: copia un bloque <article>...</article> completo
+             y cambia el texto. El valor de data-level debe ser: basico, medio o avanzado -->
+        <article class="card" data-level="basico">
+          <span class="tag tag-basico">Básico</span>
+          <h3>Estrategia número uno</h3>
+          <p>Describe aquí en pocas líneas en qué consiste y para qué sirve.</p>
+          <ul>
+            <li>Paso 1: lo primero que hay que hacer</li>
+            <li>Paso 2: lo siguiente</li>
+            <li>Paso 3: cómo saber que salió bien</li>
+          </ul>
+        </article>
+
+        <article class="card" data-level="basico">
+          <span class="tag tag-basico">Básico</span>
+          <h3>Estrategia número dos</h3>
+          <p>Otra idea sencilla que cualquiera puede probar sin preparación.</p>
+          <ul>
+            <li>Paso 1</li>
+            <li>Paso 2</li>
+          </ul>
+        </article>
+
+        <article class="card" data-level="medio">
+          <span class="tag tag-medio">Medio</span>
+          <h3>Estrategia número tres</h3>
+          <p>Requiere algo más de práctica, pero rinde mejor a largo plazo.</p>
+          <ul>
+            <li>Paso 1</li>
+            <li>Paso 2</li>
+            <li>Paso 3</li>
+          </ul>
+        </article>
+
+        <article class="card" data-level="avanzado">
+          <span class="tag tag-avanzado">Avanzado</span>
+          <h3>Estrategia número cuatro</h3>
+          <p>Para cuando ya dominas lo anterior y quieres exprimirlo al máximo.</p>
+          <ul>
+            <li>Paso 1</li>
+            <li>Paso 2</li>
+            <li>Paso 3</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== TABLA COMPARATIVA ========== -->
+    <section class="section" id="comparar">
+      <h2>Comparar de un vistazo</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Estrategia</th>
+              <th>Tiempo</th>
+              <th>Dificultad</th>
+              <th>Ganancia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Número uno</td><td>10 min</td><td>Baja</td><td>Poca</td></tr>
+            <tr><td>Número dos</td><td>20 min</td><td>Baja</td><td>Media</td></tr>
+            <tr><td>Número tres</td><td>40 min</td><td>Media</td><td>Alta</td></tr>
+            <tr><td>Número cuatro</td><td>1 h</td><td>Alta</td><td>Muy alta</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========== PREGUNTAS FRECUENTES (se abren y cierran solas) ========== -->
+    <section class="section" id="faq">
+      <h2>Preguntas frecuentes</h2>
+
+      <details>
+        <summary>¿Por dónde empiezo?</summary>
+        <p>Por las estrategias de nivel básico. Cuando te salgan bien, pasa al siguiente nivel.</p>
+      </details>
+
+      <details>
+        <summary>¿Con qué frecuencia actualizas la guía?</summary>
+        <p>Escribe aquí cada cuánto añades contenido nuevo.</p>
+      </details>
+
+      <details>
+        <summary>¿Cómo puedo ayudar o dar ideas?</summary>
+        <p>Pon aquí tu forma de contacto (Discord, correo, redes, etc.).</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Hecho por <strong>tu nombre</strong>. Proyecto personal, sin fines comerciales.</p>
+  </footer>
+
+  <!-- Aquí se conecta el archivo con la parte interactiva (filtros) -->
+  <script src="script.js"></script>
+</body>
+</html>
