@@ -160,7 +160,7 @@ a { color: var(--azul); }
   border-radius: 999px;
   border: 2px solid currentColor;
 }
-.tag-red { color: var(--red); }
+.tag-RED { color: var(--RED); }
 .tag-medio { color: var(--medio); }
 .tag-avanzado { color: var(--avanzado); }
 
