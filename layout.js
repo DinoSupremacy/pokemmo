@@ -15,7 +15,7 @@ const cabecera = `
 
 const pie = `
 <footer class="footer">
-  <p>Hecho por <strong>tu nombre</strong>. Proyecto personal, sin fines comerciales.</p>
+  <p>Hecho por <strong>xAntiKun</strong>. Proyecto personal, sin fines comerciales.</p>
 </footer>`;
 
 // Coloca cada parte en su lugar (los <div id="cabecera"> y <div id="pie"> de cada página)
