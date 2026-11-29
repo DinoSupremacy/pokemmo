@@ -1,6 +1,6 @@
 // Lee estrategias.json y dibuja las tarjetas, la tabla y la página de detalle.
 
-const NIVELES = { Red: "RED", medio: "Medio", avanzado: "Avanzado" };
+const NIVELES = { Red: "RED", medio: "Medio", Elite4: "ELITE4" };
 
 // Protege el texto para que no rompa el HTML
 function e(texto) {
