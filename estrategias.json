@@ -1,0 +1,62 @@
+[
+  {
+    "id": "estrategia-uno",
+    "titulo": "Estrategia número uno",
+    "nivel": "basico",
+    "resumen": "La más sencilla: ideal para empezar sin preparación.",
+    "tiempo": "10 min",
+    "dificultad": "Baja",
+    "ganancia": "Poca",
+    "necesitas": ["Primer requisito", "Segundo requisito"],
+    "pasos": ["Primer paso, explicado con claridad", "Segundo paso", "Cómo saber que salió bien"],
+    "consejos": "Aquí van trucos, errores comunes o lo que aprendiste."
+  },
+  {
+    "id": "estrategia-dos",
+    "titulo": "Estrategia número dos",
+    "nivel": "basico",
+    "resumen": "Otra idea simple que cualquiera puede probar hoy mismo.",
+    "tiempo": "20 min",
+    "dificultad": "Baja",
+    "ganancia": "Media",
+    "necesitas": ["Un requisito"],
+    "pasos": ["Paso 1", "Paso 2"],
+    "consejos": "Un consejo útil para esta estrategia."
+  },
+  {
+    "id": "estrategia-tres",
+    "titulo": "Estrategia número tres",
+    "nivel": "medio",
+    "resumen": "Pide más práctica, pero rinde mejor a largo plazo.",
+    "tiempo": "40 min",
+    "dificultad": "Media",
+    "ganancia": "Alta",
+    "necesitas": ["Requisito uno", "Requisito dos", "Requisito tres"],
+    "pasos": ["Paso 1", "Paso 2", "Paso 3", "Paso 4"],
+    "consejos": "Practica primero las estrategias básicas."
+  },
+  {
+    "id": "estrategia-cuatro",
+    "titulo": "Estrategia número cuatro",
+    "nivel": "medio",
+    "resumen": "Combina dos ideas anteriores para ahorrar tiempo.",
+    "tiempo": "30 min",
+    "dificultad": "Media",
+    "ganancia": "Media",
+    "necesitas": ["Dominar la uno y la dos"],
+    "pasos": ["Paso 1", "Paso 2", "Paso 3"],
+    "consejos": "Anota tus resultados para comparar."
+  },
+  {
+    "id": "estrategia-cinco",
+    "titulo": "Estrategia número cinco",
+    "nivel": "avanzado",
+    "resumen": "Para exprimirlo al máximo cuando ya dominas lo anterior.",
+    "tiempo": "1 h",
+    "dificultad": "Alta",
+    "ganancia": "Muy alta",
+    "necesitas": ["Experiencia previa", "Paciencia"],
+    "pasos": ["Paso 1", "Paso 2", "Paso 3", "Paso 4", "Paso 5"],
+    "consejos": "No te saltes pasos: cada uno depende del anterior."
+  }
+]
