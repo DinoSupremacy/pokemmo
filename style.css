@@ -208,3 +208,20 @@ details p { margin: 0.7rem 0 0; color: var(--suave); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* ===== Enlaces dentro de tarjetas ===== */
+.card h3 a { color: var(--texto); text-decoration: none; }
+.card h3 a:hover { color: var(--amarillo); text-decoration: underline; }
+
+/* ===== Páginas de contenido individuales ===== */
+.page { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.page h1 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); font-weight: 800; }
+.page h2 { margin-top: 2rem; font-size: 1.5rem; }
+.page img { max-width: 100%; height: auto; border-radius: var(--radio); }
+.volver { display: inline-block; margin-bottom: 1rem; font-weight: 600; }
+
+/* ===== Elementos creados desde el JSON ===== */
+.aviso { color: var(--suave); border: 1px dashed var(--borde); border-radius: var(--radio); padding: 1rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0; }
+.meta span { background: var(--panel); border: 1px solid var(--borde); border-radius: 999px; padding: 0.25rem 0.9rem; font-size: 0.95rem; }
+table a { color: var(--azul); font-weight: 600; }
