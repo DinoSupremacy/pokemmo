@@ -3,7 +3,7 @@
    Para cambiar el look de toda la página, edita estos valores.
    ========================================================== */
 :root {
-  --fondo: #12162b;        /* fondo general */
+  --fondo: #acff11;        /* fondo general */
   --barra: #0c1020;        /* barra superior y pie de página */
   --panel: #1b2140;        /* fondo de tarjetas */
   --borde: #2c3566;        /* líneas y bordes */
